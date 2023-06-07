@@ -1,4 +1,7 @@
 **Código index.html**
+
+
+
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
