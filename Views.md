@@ -1,3 +1,4 @@
+**logica del proyecto**
 from datetime import datetime
 from django.db import IntegrityError
 from django.shortcuts import render, redirect
